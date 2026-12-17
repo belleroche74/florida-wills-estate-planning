@@ -1,0 +1,10 @@
+{
+  "name": "florida-wills-estate-planning",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Flat fee wills and estate planning website",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=20" },
+  "dependencies": { "nodemailer": "^6.9.16" }
+}
